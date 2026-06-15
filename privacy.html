@@ -8,123 +8,124 @@
 <body>
   <h1>سياسة خصوصية بوت يقين</h1>
 
- # Privacy Policy — Yaqeen Bot
+# سياسة الخصوصية — بوت يقين
 
-**Last updated:** [insert date]
+**آخر تحديث:** [ضع التاريخ هنا]
 
-This Privacy Policy explains how the **Yaqeen** bot ("the Bot", "Yaqeen", "we", "us") handles data within the Discord servers it is added to. By using the Bot or adding it to your server, you agree to this Policy.
+تشرح هذه السياسة كيف يتعامل بوت **يقين** (المشار إليه بـ«البوت» أو «يقين») مع البيانات داخل خوادم (سيرفرات) Discord التي يُضاف إليها. باستخدامك للبوت أو إضافتك له إلى سيرفرك، فإنك توافق على ما ورد في هذه السياسة.
 
-Yaqeen is a Discord bot that posts Islamic remembrances (adhkar), selected Qur'anic verses, and supplications (du'as), and schedules their automatic posting, with independent settings for each server. The Bot is designed to collect as little data as possible and stores only the server settings required to operate its features.
-
----
-
-## 1. Scope of This Policy
-
-This Policy applies only to the **Yaqeen** bot — the application dedicated to posting and scheduling adhkar, verses, and du'as inside servers. It does not cover any other internal tools we may operate separately; those run under separate tokens and serve purposes unrelated to the public service Yaqeen provides.
+يقين بوت ديسكورد وظيفته نشر الأذكار والآيات القرآنية والأدعية وجدولة نشرها تلقائيًا، مع إعدادات مستقلة لكل سيرفر. صُمّم البوت ليجمع أقل قدر ممكن من البيانات، ويقتصر ما يحفظه على إعدادات السيرفر اللازمة لتشغيل خدماته.
 
 ---
 
-## 2. Data We Collect and Store
+## 1. نطاق هذه السياسة
 
-Yaqeen stores **per-server settings only** and does not store any personal data about members. The stored data includes:
-
-- **Server ID:** to associate settings with the correct server.
-- **Channel IDs:** the channels an administrator designates for posting adhkar, verses, or du'as, plus a fallback shared channel.
-- **One Role ID (optional):** the role an administrator permits to use the Bot's manual commands, if set.
-- **Configuration values:** on/off states (auto-posting, adhkar, verses, du'as, manual commands) and repeat intervals (in minutes) for each type and for the shared channel.
-- **Operational timestamps:** the times of the last automatic post and last command usage per type, used to manage scheduling, prevent duplicate posting, and enforce a cooldown between commands.
-- **Custom adhkar:** remembrance texts that server administrators voluntarily add through the settings panel.
-
-> This data relates to server configuration and operation; it is not personally identifying information about individuals.
+تنطبق هذه السياسة على بوت **يقين** فقط، وهو التطبيق المخصّص لنشر الأذكار والآيات والأدعية وجدولتها داخل السيرفرات. لا تشمل هذه السياسة أي بوتات أو أدوات داخلية أخرى قد نشغّلها بشكل منفصل، إذ تعمل تلك الأدوات بتوكنات مستقلة ولها أغراض مختلفة عن الخدمة العامة التي يقدّمها يقين.
 
 ---
 
-## 3. Data We Process Temporarily and Do Not Store
+## 2. البيانات التي نجمعها ونخزّنها
 
-While handling commands and interactions, Yaqeen may process certain information transiently **without saving it** to any persistent storage:
+يحفظ يقين **إعدادات خاصة بكل سيرفر** فقط، ولا يحفظ أي بيانات شخصية عن الأعضاء. تشمل البيانات المخزّنة ما يلي:
 
-- **A member's ID and roles:** read at the moment a command runs solely to verify permission (whether the member is the server owner, has the Administrator permission, or holds the permitted role); not stored.
-- **General server information:** such as the server name, ID, and approximate member count, which may appear in an operational report visible only to the Bot operator and is read from Discord at request time without being saved.
-- **A temporary settings-panel reference:** held in memory for a short period (about 15 minutes) to update the settings panel itself, then automatically discarded.
+- **معرّف السيرفر (Server ID):** لربط الإعدادات بالسيرفر الصحيح.
+- **معرّفات القنوات (Channel IDs):** القنوات التي يحدّدها المسؤول لنشر الأذكار أو الآيات أو الأدعية، والقناة الموحّدة الاحتياطية.
+- **معرّف رتبة واحدة (Role ID) — اختياري:** الرتبة التي يسمح لها المسؤول باستخدام أوامر البوت اليدوية، إن حدّدها.
+- **إعدادات التشغيل:** حالات التفعيل والإيقاف (النشر التلقائي، الأذكار، الآيات، الأدعية، الأوامر اليدوية)، ومُدد التكرار بالدقائق لكل نوع وللقناة المشتركة.
+- **طوابع زمنية تشغيلية:** أوقات آخر إرسال تلقائي وآخر استخدام للأوامر لكل نوع، وتُستخدم لتنظيم الجدولة ومنع التكرار وتطبيق فترة الانتظار بين الأوامر.
+- **الأذكار المخصّصة:** نصوص الأذكار التي يضيفها مسؤولو السيرفر طوعًا عبر لوحة الإعدادات.
 
----
-
-## 4. Data We Never Collect
-
-- We do not read or store **members' message content**; in its public configuration Yaqeen does not request the "Message Content Intent" and relies only on the basic server access (Guilds) intent.
-- We do not collect direct messages (DMs).
-- We do not collect voice data or voice channel states.
-- We do not store usernames or avatars.
-- We do not collect email addresses, phone numbers, or any personally identifying information.
-- We do not use tracking tools or behavioral analytics on members.
+> هذه البيانات تتعلق بإعداد السيرفر وتشغيله، وليست بيانات تعريف شخصية عن الأفراد.
 
 ---
 
-## 5. How We Use Data
+## 3. بيانات نعالجها مؤقتًا ولا نخزّنها
 
-Stored data is used for a single purpose: **operating Yaqeen's services**, including:
+أثناء تنفيذ الأوامر والتفاعلات، قد يعالج يقين بعض المعلومات بشكل لحظي **دون حفظها** على أي وسيط تخزين دائم:
 
-- Posting adhkar, verses, and du'as in the channels set by the administrator.
-- Scheduling automatic posting according to the configured intervals and preventing duplicate posting within the same period.
-- Enforcing a cooldown between manual commands.
-- Verifying permission to use commands.
-- Keeping each server's preferences independent of other servers.
-
-We do not sell, rent, or use data for any advertising purpose.
+- **معرّف العضو ورتبه:** يُقرأ لحظة تنفيذ الأمر للتحقق من الصلاحية فقط (هل العضو مالك السيرفر أو يملك صلاحية المسؤول أو يحمل الرتبة المسموح لها)، ولا يُخزَّن.
+- **بيانات السيرفر العامة:** مثل اسم السيرفر ومعرّفه وعدد الأعضاء التقريبي، وقد تُعرض ضمن تقرير تشغيلي خاص بمشغّل البوت، وتُقرأ من Discord لحظة الطلب دون حفظها.
+- **مرجع مؤقت للوحة الإعدادات:** يُحتفظ به في الذاكرة لمدة قصيرة (نحو 15 دقيقة) لتحديث لوحة الإعدادات نفسها، ثم يزول تلقائيًا.
 
 ---
 
-## 6. Sharing Data with Third Parties
+## 4. بيانات لا نجمعها إطلاقًا
 
-We do not share stored data with any third party. Yaqeen operates through the Discord platform and its operation is subject to the [Discord Terms of Service](https://discord.com/terms) and [Discord Privacy Policy](https://discord.com/privacy). Messages the Bot sends within your server are displayed according to your server's settings and Discord's permissions.
-
----
-
-## 7. Data Storage and Retention
-
-- Server settings are stored in data files on the server that hosts the Bot.
-- Settings remain stored for as long as the Bot is present in the server, or until an administrator requests their deletion.
-- When the Bot is removed from a server, it stops operating there, and the associated settings can be deleted as described in the next section.
+- لا نقرأ ولا نخزّن **محتوى رسائل الأعضاء**؛ ولا يطلب يقين في تشغيله العام صلاحية «Message Content Intent»، بل يكتفي بصلاحية الوصول الأساسية للسيرفرات (Guilds).
+- لا نجمع الرسائل الخاصة (DMs).
+- لا نجمع بيانات الصوت أو حالات القنوات الصوتية.
+- لا نخزّن أسماء المستخدمين أو صورهم الرمزية.
+- لا نجمع عناوين بريد إلكتروني أو أرقام هواتف أو أي بيانات تعريف شخصية.
+- لا نستخدم أدوات تتبّع أو تحليلات سلوكية للأعضاء.
 
 ---
 
-## 8. Data Deletion
+## 5. كيف نستخدم البيانات
 
-Server data can be deleted by any of the following methods:
+تُستخدم البيانات المخزّنة لغرض واحد هو **تشغيل خدمات يقين**، ويشمل ذلك:
 
-1. **The "Reset" (تصفير) button in the `/اعدادات` (settings) panel:** restores the server's settings to their defaults and removes custom settings (including channels, the role, and custom adhkar).
-2. **Removing the Bot from the server:** stops the service there. To permanently delete the stored settings associated with the server after removal, contact us using the details below.
-3. **Direct request:** the server owner or a member with the Administrator permission may request deletion of their server's data by contacting us and providing the Server ID.
+- إرسال الأذكار والآيات والأدعية في القنوات التي حدّدها المسؤول.
+- جدولة النشر التلقائي وفق المُدد المحدّدة، ومنع تكرار النشر في نفس الفترة.
+- تطبيق فترة انتظار بين الأوامر اليدوية.
+- التحقّق من صلاحية استخدام الأوامر.
+- حفظ تفضيلات كل سيرفر بشكل مستقل عن بقية السيرفرات.
 
-We commit to fulfilling deletion requests within a reasonable period after verifying the request.
-
----
-
-## 9. Data Security
-
-We take reasonable steps to protect stored data against unauthorized access. However, no system can be guaranteed to be perfectly secure, and we cannot guarantee the absolute security of data transmitted or stored.
+لا نبيع البيانات ولا نؤجّرها ولا نستخدمها لأي غرض إعلاني.
 
 ---
 
-## 10. Children's Privacy
+## 6. مشاركة البيانات مع أطراف ثالثة
 
-Use of Discord is subject to a minimum age requirement under the [Discord Terms of Service](https://discord.com/terms). Yaqeen does not target children and does not knowingly collect any personal data from them.
-
----
-
-## 11. Changes to This Policy
-
-We may update this Policy from time to time. The last-updated date will appear at the top of the page, and your continued use of the Bot after changes are posted constitutes acceptance of them.
+لا نشارك البيانات المخزّنة مع أي طرف ثالث. يعمل يقين عبر منصة Discord، ويخضع تشغيله لـ[شروط خدمة Discord](https://discord.com/terms) و[سياسة خصوصية Discord](https://discord.com/privacy). الرسائل التي يرسلها البوت داخل سيرفرك تظهر وفق إعدادات السيرفر وصلاحيات Discord.
 
 ---
 
-## 12. Contact
+## 7. تخزين البيانات والاحتفاظ بها
 
-For any privacy inquiry or to request data deletion, contact us via:
+- تُحفظ إعدادات السيرفرات في ملفات بيانات على الخادم الذي يستضيف البوت.
+- تبقى الإعدادات محفوظة طالما أن البوت موجود في السيرفر أو حتى يطلب المسؤول حذفها.
+- عند إزالة البوت من السيرفر، يتوقف عن العمل فيه، ويمكن طلب حذف الإعدادات المرتبطة به كما هو موضّح في القسم التالي.
 
-- **Name/contact:** [insert name]
-- **Email:** [insert email]
-- **Discord support server:** [insert invite link]
+---
+
+## 8. حذف البيانات
+
+يمكن حذف بيانات السيرفر بأي من الطرق التالية:
+
+1. **زر «تصفير» داخل لوحة `/اعدادات`:** يعيد إعدادات السيرفر إلى وضعها الافتراضي ويزيل الإعدادات المخصّصة (بما فيها القنوات والرتبة والأذكار المخصّصة).
+2. **إزالة البوت من السيرفر:** يوقف الخدمة في السيرفر. لحذف الإعدادات المخزّنة المرتبطة بالسيرفر نهائيًا بعد الإزالة، تواصل معنا عبر بيانات التواصل أدناه.
+3. **طلب مباشر:** يمكن لمالك السيرفر أو من يملك صلاحية المسؤول طلب حذف بيانات سيرفره عبر التواصل معنا مع تزويدنا بمعرّف السيرفر (Server ID).
+
+نلتزم بتنفيذ طلبات الحذف خلال مدة معقولة بعد التحقّق من الطلب.
+
+---
+
+## 9. أمن البيانات
+
+نتّخذ خطوات معقولة لحماية البيانات المخزّنة من الوصول غير المصرّح به. ومع ذلك، لا يمكن ضمان أمان أي نظام بشكل مطلق، ولا يمكننا ضمان الأمان المطلق للبيانات المنقولة أو المخزّنة.
+
+---
+
+## 10. خصوصية القاصرين
+
+يخضع استخدام Discord لحدّ أدنى للعمر وفق [شروط خدمة Discord](https://discord.com/terms). لا يستهدف يقين الأطفال ولا يجمع عن قصد أي بيانات شخصية منهم.
+
+---
+
+## 11. التعديلات على هذه السياسة
+
+قد نُحدّث هذه السياسة من وقت لآخر. سيظهر تاريخ آخر تحديث في أعلى الصفحة، ويُعدّ استمرار استخدامك للبوت بعد نشر التعديلات موافقة عليها.
+
+---
+
+## 12. التواصل
+
+لأي استفسار حول الخصوصية أو لطلب حذف بيانات، تواصل معنا عبر:
+
+- **اسم/جهة التواصل:** [ضع الاسم هنا]
+- **البريد الإلكتروني:** [ضع البريد هنا]
+- **سيرفر الدعم على Discord:** [ضع رابط الدعوة هنا]
+
 
 </body>
 </html>
